@@ -18,3 +18,5 @@ Isso mostra para o professor que você sabe o que é uma migração, mas optou p
 │
 ├── migrations/           <-- Histórico de alterações do Banco
 └── postman/              <-- Arquivos para testes de integração
+
+Projeto Back-end - Rede Raízes do NordesteProjeto multidisciplinar desenvolvido para a trilha de Back-end (ADS - UNINTER).TecnologiasPython FastAPI SQLite Como rodarInstale as dependências: pip install -r requirements.txtInicie a API: uvicorn app.main:app --reloadAcesse o Swagger em: http://127.0.0.1:8000/docs 
