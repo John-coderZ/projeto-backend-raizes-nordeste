@@ -1,0 +1,1 @@
+Esta API utiliza a documentação automática OpenAPI (Swagger). Para testes via Postman, basta importar o arquivo JSON disponível em http://127.0.0.1:8000/openapi.json com a aplicação rodando. Isso carregará automaticamente todos os endpoints, parâmetros e autenticação JWT configurados.
